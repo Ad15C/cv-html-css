@@ -1,10 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,700;1,400&display=swap');
 
-@font-face{
+@font-face {
     font-family: 'Lato';
-    src: url(./Lato/Lato-Regular.ttf) format('truetype');
-    font-style: normal;
-    font-weight: 400;
+    src: url(./Lato/Lato-Italic.ttf) format('truetype');
+    font-style: italic;
+    font-weight: 400; 
 }
 
 @font-face {
@@ -21,12 +21,9 @@
     font-weight: 400; 
 }
 
-html{
-    width: 1160px;
-    padding-left: 100px;
-    margin-left: 250px;
-    padding-right: 100px;
-    margin-right: 110px;
+body{
+    max-width: 1160px;
+    margin: 0 auto; /* centre horizontalement */
 }
 
 header{
@@ -71,9 +68,18 @@ address{
     font-style: italic;
     color: white;
     display: flex;
-    justify-content: space-between;
-    align-items: baseline;   
-    
+    justify-content: space-around; /* meilleur centrage */
+    align-items: center;
+    text-align: center;  
+}
+
+address a{
+    color: white;
+    text-decoration: none;
+}
+
+address a:hover{
+    text-decoration: underline;
 }
 
 h3{
@@ -96,11 +102,15 @@ dl{
     font-family: 'Raleway';
 }
 
-h6{
+.update{
     color: white;
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 5px;
+    margin: 10px 0 0 0;
+    text-indent: 0;
+    font-size: 0.8em;
 }
 
 a{
@@ -148,18 +158,15 @@ p{
     font-family: 'Raleway';
 }
 
-
-
-
 .aside_li{
     color: white;   
 }
 
-.Experiences_Professionnelles{
+.experiences-professionnelles{
     font-family: 'Raleway', sans-serif;
 }
 
-.Competences{
+.competences{
     font-family: 'Raleway', sans-serif;
 }
 
@@ -179,11 +186,13 @@ footer{
 
 footer img{
     width: 30px;
-    height:30px;
+    height: 30px;
     padding-left: 20px;
     padding-top: 30px;
+    transition: opacity 0.3s ease;
 }
 
 footer img:hover{
-    opacity: 0.2;
+    opacity: 0.7;
+    transform: scale(1.1);
 }
