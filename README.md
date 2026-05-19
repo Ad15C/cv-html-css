@@ -1,10 +1,6 @@
-# README – CV en HTML & CSS
+# CV en HTML & CSS
 
-## Présentation du projet
-
-Ce projet consiste en la réalisation d’un **CV en ligne** en utilisant uniquement HTML5 et CSS3.
-
-Il a été réalisé dans le cadre de ma formation de **Développeuse Web Junior** au Centre Européen de Formation.
+CV en ligne développé avec HTML5 et CSS3 dans le cadre de ma formation en développement web.
 
 ## Objectifs
 
@@ -20,7 +16,18 @@ Il a été réalisé dans le cadre de ma formation de **Développeuse Web Junior
 - Google Fonts
 - Flexbox (mise en page)
 
+# Compétences développées
+
+- Structuration HTML sémantique
+- Mise en page responsive
+- Utilisation de Flexbox
+- Intégration web
+- Organisation d’un projet frontend
+- Gestion des assets et ressources
+
+  
 ## Structure du projet
+```txt
 /Mon_cv
 │── index.html
 │── /CSS
@@ -30,6 +37,7 @@ Il a été réalisé dans le cadre de ma formation de **Développeuse Web Junior
 │     ├── linkedin.png
 │     ├── twitter.png
 │     └── signe-github.png
+```
 
 ## Fonctionnalités
 - Présentation personnelle
@@ -38,6 +46,18 @@ Il a été réalisé dans le cadre de ma formation de **Développeuse Web Junior
 - Compétences
 - Liens vers réseaux sociaux
 - Design structuré avec une sidebar
+
+# Installation
+
+## Cloner le projet
+
+```bash
+git clone https://github.com/USERNAME/mon_cv.git
+```
+
+## Ouvrir le projet
+
+Ouvrir simplement le fichier `index.html` dans un navigateur.
 
 ## Contact
 
